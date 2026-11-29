@@ -1,0 +1,11 @@
+# Never commit wallet material or secrets
+*.keys
+*.wallet
+*.wallet.keys
+*.seed
+*.key
+*.pem
+*.env
+.env*
+wallets/
+secrets/
