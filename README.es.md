@@ -7,8 +7,8 @@
 <p align="center">
 <img alt="Linux" src="https://img.shields.io/badge/Linux-101015?style=for-the-badge&amp;logo=linux&amp;logoColor=E82127">
 <img alt="BlackArch" src="https://img.shields.io/badge/BlackArch-101015?style=for-the-badge&amp;logo=archlinux&amp;logoColor=E82127">
-<img alt="Monero" src="https://img.shields.io/badge/Monero-101015?style=for-the-badge&amp;logoColor=E82127">
-<img alt="Privacidad" src="https://img.shields.io/badge/Privacidad-101015?style=for-the-badge&amp;logoColor=E82127">
+<img alt="Monero" src="https://img.shields.io/badge/Monero-101015?style=for-the-badge&amp;logoColor=E82127&amp;logo=monero">
+<img alt="Privacidad" src="https://img.shields.io/badge/Privacidad-101015?style=for-the-badge&amp;logoColor=E82127&amp;logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiBmaWxsPSJub25lIiBzdHJva2U9IiNFODIxMjciIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMTIgMmw5IDR2NmMwIDUtNCA4LTkgMTAtNS0yLTktNS05LTEwVjZ6TTggMTJsMyAzIDUtNiIvPjwvc3ZnPg%3D%3D">
 </p>
 
 [English](README.md) · [Descargas oficiales](https://www.getmonero.org/downloads/) · [Guías oficiales](https://www.getmonero.org/resources/user-guides/)
