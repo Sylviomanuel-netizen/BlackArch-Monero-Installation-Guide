@@ -1,3 +1,5 @@
+![BLACKARCH OPS | BlackArch Monero Installation Guide](file_0000000031b481f5812ed5374dd763ae.png)
+
 <h1 align="center">BlackArch Monero Installation Guide</h1>
 
 <p align="center"><strong>BLACKARCH OPS | Research &amp; Investigation</strong></p>
